@@ -188,11 +188,11 @@ src="https://komarev.com/ghpvc/?username=lalithadityas&label=PROFILE+VIEWS&color
 
 <p align="center">
 
-<a href="https://github.com/lalithadityas/CertifyMe-Certification-Tracking-Platform-Backend">
+<a href="https://github.com/lalithadityas/certifyme-frontend">
 <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=lalithadityas&repo=CertifyMe-Certification-Tracking-Platform-Backend&theme=github_dark&hide_border=true&show_owner=false"/>
 </a>
 
-<a href="https://github.com/lalithadityas/Lalith-Aditya-Singuparapu-s-Portfolio">
+<a href="https://github.com/lalithadityas/lalith-portfolio">
 <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=lalithadityas&repo=Lalith-Aditya-Singuparapu-s-Portfolio&theme=github_dark&hide_border=true&show_owner=false"/>
 </a>
 
@@ -208,7 +208,7 @@ src="https://komarev.com/ghpvc/?username=lalithadityas&label=PROFILE+VIEWS&color
 <a href="https://github.com/lalithadityas"><img src="https://skillicons.dev/icons?i=github" height="48"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/lalith-aditya-singuparapu/"><img src="https://skillicons.dev/icons?i=linkedin" height="48"></a>&nbsp;&nbsp;
 <a href="mailto:lalithadityasinguparapu@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48"></a>&nbsp;&nbsp;
-<a href="https://lalithadityasportfolio.vercel.app"><img src="https://img.icons8.com/fluency/48/globe-earth.png" height="48"></a>
+<a href="https://lalithadityas.vercel.app"><img src="https://img.icons8.com/fluency/48/globe-earth.png" height="48"></a>
 </p>
 
 <!--Footer-->
