@@ -28,7 +28,7 @@ src="https://komarev.com/ghpvc/?username=lalithadityas&label=PROFILE+VIEWS&color
 - 💡 Interested in **Backend Systems, Full Stack Development, AI Products, and Cloud Architecture**
 - ⚙️ Strong focus on **Spring Boot, PostgreSQL, REST APIs, JWT Authentication, and React**
 - 🧠 Practicing **DSA and problem solving** regularly
-- 🎯 Goal: Become a strong **Software Engineer & Backend Architect**
+- 🎯 Goal: Become a strong **Software Development Engineer & Full Stack Developer**
 - 📫 Reach me at: **lalithadityasinguparapu@gmail.com**
 
 ---
