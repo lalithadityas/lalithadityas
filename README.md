@@ -23,7 +23,7 @@ src="https://komarev.com/ghpvc/?username=lalithadityas&label=PROFILE+VIEWS&color
 
 <h2 align="center">🚀 ABOUT ME</h2>
 
-- 🔭 Currently building **[BookMyCare](https://github.com/lalithadityas/BookMyCare-Patient-Appointment-Booking-System)** - a scalable patient appointment booking platform
+- 🔭 Currently building **[BookMyCare](https://github.com/lalithadityas/bookmycare)** - a scalable patient appointment booking platform
 - 🌱 Learning **System Design, AWS, Scalable Backend Engineering, and AI Integrations**
 - 💡 Interested in **Backend Systems, Full Stack Development, AI Products, and Cloud Architecture**
 - ⚙️ Strong focus on **Spring Boot, PostgreSQL, REST APIs, JWT Authentication, and React**
